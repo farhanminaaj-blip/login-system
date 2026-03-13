@@ -12,7 +12,7 @@ connectDB();
 app.use(express.json());
 
 app.use(cors({
-  origin: "*",
+  origin: "https://frontend-555m.onrender.com",
   methods: ["GET","POST","PUT","DELETE"],
   credentials: true
 }));
